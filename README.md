@@ -138,10 +138,9 @@ npm test -- --coverage
 
 ## 📸 Screenshots
 
-Add screenshots to the `assets/` folder and reference them here:
+ screenshots that you can  reference them here:
 
 - `assets/form-screenshot.png` - Main form interface
-- `assets/validation-errors.png` - Error state demonstration
 - `assets/responsive-design.png` - Mobile responsiveness
 
 ## 🔧 Development
@@ -173,7 +172,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**Your Name**
+Betelihem Araya
 
 - GitHub: https://github.com/Betelihemaraya
 - LinkedIn: https://linkedin.com/in/betelihem-araya
